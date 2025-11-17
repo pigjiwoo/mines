@@ -1,0 +1,28 @@
+name: mine
+version: '1.0-SNAPSHOT'
+main: org.examdd.mine.Mine
+api-version: '1.21'
+
+commands:
+  광부스킬:
+    description: 광부 스킬 GUI 열기
+    aliases: [스킬, minerskill, skill]
+  광부관리:
+    description: 광부 시스템 관리 명령어 (OP 전용)
+    aliases: [mineadmin, mineradmin]
+    usage: |
+      §c사용법:
+      §e/광부관리 레벨설정 <플레이어> <레벨>
+      §e/광부관리 경험치추가 <플레이어> <경험치>
+      §e/광부관리 초기화 <플레이어>
+      §e/광부관리 정보 <플레이어>
+    permission: mine.admin
+    permission-message: §c이 명령어를 사용할 권한이 없습니다!
+
+permissions:
+  mine.use:
+    description: 광부 플러그인 사용 권한
+    default: true
+  mine.admin:
+    description: 광부 관리 명령어 사용 권한
+    default: op

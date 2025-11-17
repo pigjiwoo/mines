@@ -1,0 +1,59 @@
+# 광부 스킬 플러그인 설정 파일
+
+# 블록별 경험치 설정
+exp:
+  deepslate: 1
+  stone: 1
+  coal_ore: 2
+  deepslate_coal_ore: 2
+  iron_ore: 2
+  deepslate_iron_ore: 2
+  copper_ore: 2
+  deepslate_copper_ore: 2
+  gold_ore: 3
+  deepslate_gold_ore: 3
+  redstone_ore: 2
+  deepslate_redstone_ore: 2
+  lapis_ore: 2
+  deepslate_lapis_ore: 2
+  diamond_ore: 3
+  deepslate_diamond_ore: 3
+  emerald_ore: 3
+  deepslate_emerald_ore: 3
+  nether_quartz_ore: 2
+  nether_gold_ore: 2
+  ancient_debris: 5
+
+# 레벨업 설정
+level_up:
+  base_exp: 100 # 기본 필요 경험치
+  exp_multiplier: 1.5 # 레벨당 경험치 배율
+  points_per_level: 1 # 레벨업 시 획득 포인트
+
+# 스킬 설정
+skills:
+  haste_duration:
+    max_level: 5
+    duration_per_level: 1
+    base_duration: 5
+    unlock_level: 5
+  # 광물 획득 확률 증가
+  ore_drop_boost:
+    max_level: 5
+    chance_per_level: 5 # 레벨당 5% 확률 증가 (최대 25%)
+
+  haste_stack:
+    max_level: 5
+    enabled: true
+    max_stack: 99 # 최대 스택 개수
+    stack_reduce_per_level: 1 # 레벨당 필요 스택 감소량
+
+  haste_active:
+    base_duration: 5 # 기본 지속시간 (초)
+    haste_level: 4 # 성급함 레벨
+
+
+  # 곡괭이 내구도 보호
+  pickaxe_durability:
+    max_level: 5
+    reduce_per_level: 10 # 레벨당 10% 확률로 내구도 소모 방지

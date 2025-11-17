@@ -1,0 +1,12 @@
+players:
+  0ede967a-8a70-4823-b1e0-8b8e502accdd:
+    level: 6
+    exp: 172
+    points: 0
+    minerStack: 8
+    lastHasteUse: 0
+    skills:
+      ore_drop_boost: 1
+      haste_duration: 2
+      haste_stack: 1
+      pickaxe_durability: 1
